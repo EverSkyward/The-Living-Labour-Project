@@ -1,0 +1,45 @@
+name: Verify
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      ELAN_TOOLCHAIN: leanprover/lean4:v4.24.0
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install Lean 4.24.0
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/leanprover/elan/releases/download/v4.1.2/elan-x86_64-unknown-linux-gnu.tar.gz -o elan.tar.gz
+          echo 'f81c2e48c1588d4612cd2c8851947898a45ac8d72748a07dff3a5694f1cf589b  elan.tar.gz' | sha256sum -c
+          tar -xzf elan.tar.gz
+          ./elan-init -y --default-toolchain none
+          "$HOME/.elan/bin/elan" toolchain install leanprover/lean4:v4.24.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch missing mathlib cache
+        run: lake exe cache get $(awk '/^import Mathlib\./ {print $2}' Praxis/*.lean | sort -u)
+      - name: Verify
+        run: python3 verify.py
+      - name: Archive checked records for this revision
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: verification-${{ github.sha }}
+          if-no-files-found: error
+          path: |
+            证明源码.sha256
+            复核记录.txt
+            证明索引.md
+            生产与实现.csv
+            订单与支付.jsonl
+            交割与改投.csv
+            研究任务.md
