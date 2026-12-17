@@ -1,4 +1,5 @@
 import Praxis.Social
+import Praxis.Machinery
 
 /- Arithmetic checks for the letters of 30 April and 11 July 1868.
    Differences of rates are observable ex post. No rule for choosing
@@ -56,21 +57,41 @@ theorem contrary_sign :
 
 -- e is the rate for labour actually employed. V counts all uses of the
 -- variable advance over the year, not its balance at a single date.
-theorem annual {e V K : ℝ} (he : 0 < e) (hk : 0 < K) :
+theorem annual_order {e V K : ℝ} (he : 0 < e) (hk : 0 < K) :
     (e * V / K < e ↔ V < K) ∧ (e * V / K = e ↔ V = K) ∧
     (e < e * V / K ↔ K < V) := by
   rw [div_lt_iff₀ hk, div_eq_iff hk.ne', lt_div_iff₀ hk,
       mul_lt_mul_iff_right₀ he, mul_right_inj' he.ne', mul_lt_mul_iff_right₀ he]
   exact ⟨Iff.rfl, Iff.rfl, Iff.rfl⟩
 
--- Same service life, same output and other outlays. b is the labour
--- embodied in the new equipment, p its money cost in the common unit.
-theorem machine {L N b p w : ℝ} (hl : N < L) :
+-- The old identity is retained only as arithmetic in ONE common unit.
+theorem machine_arithmetic {L N b p w : ℝ} (hl : N < L) :
     (b < L ∧ ¬ b < N ↔ N ≤ b ∧ b < L) ∧
     (p < w ↔ b - N < (w - N) - (p - b)) ∧
     (∃ z : ℝ, N < z ∧ z < L) := by
   refine ⟨by simp [and_comm], ?_, ⟨(N+L)/2, by linarith, by linarith⟩⟩
   constructor <;> intro <;> linarith
+
+-- V is obtained from the number of completed turnovers over a stated horizon.
+theorem annual {T work delay e v K : ℝ} {n : ℕ}
+    (ht : Turn.ExactTurns T work delay n) (hc : 0 < work + delay)
+    (he : 0 < e) (hv : 0 < v) (hk : 0 < K) :
+    Turn.totalTime work delay n ≤ T ∧ T < Turn.totalTime work delay (n+1) ∧
+    Turn.annualSurplusRate (e*v) v n = n * e ∧
+    (e * (n*v) / K < e ↔ n*v < K) ∧
+    (e * (n*v) / K = e ↔ n*v = K) ∧
+    (e < e * (n*v) / K ↔ K < n*v) := by
+  obtain ⟨lo,hi⟩ := (Turn.exactTurns_iff _ _ _ _ hc).mp ht
+  refine ⟨lo,hi,?_,annual_order he hk⟩
+  rw [Turn.annualSurplusRate, ← mul_assoc, mul_div_cancel_right₀ _ hv.ne']
+
+-- At value, a strict saving of labour can still fail to lower outlay.
+-- Actual quotations need the separate cash comparison in Machinery.
+theorem machine (j : Machinery.Job) (atValue : j.SettlesAtValue) :
+    j.savesLabour ∧ ¬ j.cutsOutlay ↔
+      j.displacedNeed.hours ≤ j.embodied.hours ∧
+      j.embodied.hours < j.displacedWork.hours := by
+  rw [Machinery.saving_iff, Machinery.outlay_at_value j atValue, not_lt, and_comm]
 
 -- If part a of the surplus is accumulated, the rest must support B.
 -- The minimality statement does not assume a continuous workforce.

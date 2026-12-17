@@ -1,5 +1,9 @@
 import Praxis.Basic
 
+/- Historical scalar benchmark. A, B and C use the same normalised unit as
+   value. Common processing and one-for-one conversion are assumptions. The
+   old identifiers below do not establish use-value substitutability.
+   See Workshop.Quantity and Reproduction.Stock for the typed alternative. -/
 namespace Praxis.Material
 
 noncomputable section
@@ -183,7 +187,7 @@ theorem special_sufficient_iff (p z s : ℝ) :
   unfold specialNeed specialSupply
   constructor <;> intro h <;> linarith
 
-/-- Physical input and actual living labour give the next outputs separately. -/
+/-- Identity for the two normalised magnitudes in this benchmark only. -/
 theorem physical_reproduction (z : ℝ) :
     firstNeed z + z / 2 = A z ∧
     secondNeed z + (1 - z) = B z ∧

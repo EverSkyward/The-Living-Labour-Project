@@ -3,7 +3,8 @@ import Praxis.Material
 import Praxis.Tail
 import Mathlib.Data.Real.Sqrt
 
-/- A conditional example. Bids have to be funded independently. The aggregate
+/- Historical scalar benchmark: no durable capital, no buyer or crew formation.
+   Both capacities are supplied from outside. Bids have to be funded independently. The aggregate
    equalities are restrictions on admissible examples, not clearing algorithms.
    There is no target share or economy-wide rate in a firm's operation. -/
 noncomputable section
@@ -114,7 +115,7 @@ theorem intention {p : ℝ} (h : Region p) :
     exact mul_le_mul_of_nonneg_left e₂ (sub_nonneg.mpr h.2)
   refine ⟨?_,?_,?_⟩ <;> linarith [h.2]
 
--- Staffing is a bound on newly operable hours, not on money wages.
+-- h is an externally supplied bound in equivalent shares.
 def Feasible (p m h z : ℝ) := p ≤ z ∧ z ≤ plan p ∧
   specialNeed z ≤ specialSupply p m ∧ z/2 ≤ (p+h)/2
 
