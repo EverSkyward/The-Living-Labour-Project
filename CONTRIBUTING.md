@@ -2,6 +2,10 @@
 
 [Research questions](README.md#research-questions) · [中文指南](#中文指南) · [首批研究问题](README.zh-CN.md#首批研究问题)
 
+[Live threads, dependencies and handovers · 接题、依赖与交接](研究任务.md) · [Licensing · 许可边界](LICENSE)
+
+Submit only material you can share under the [applicable terms](LICENSE). Identify third-party quotations or data and their sources separately. Software and Lean: GPL-3.0-only. Original writing and research records: CC BY-SA 4.0. The project logo is excluded.
+
 ## Start with one checkable claim
 
 Search **Issues** for the research ID or a key phrase, including closed threads. If there is a relevant thread, reply there. Otherwise open **Issues → New issue**. Use `[LLP-03]` for an existing topic or `[Proposal]` for a new one. The ID groups related work; it does not give anyone exclusive ownership of a question.
@@ -44,12 +48,14 @@ Credit the people who posed the question, supplied evidence, found an error or c
 
 ## Check the formal work
 
-- **Numerical replay:** `python3 replay.py` uses only the Python standard library. The case where both limits halve each period (`双逐期减半`) approaches a share of 0.41 for sector A with a positive profit-rate gap. Compare it with `双常量 .2`.
+- **Numerical replay:** `python3 replay.py` checks both tables and the transaction log using only the standard library. `python3 benchmark.py` separately displays the seven legacy paths. Run `python3 -m unittest discover -s tests` for counterfactuals.
 - **Unmodified checkout:** install Git, Python 3.9+ and [elan](https://lean-lang.org/install/). Run `lake exe cache get`, then `python3 verify.py`. This builds the project, checks the pinned versions and axiom dependencies, runs the replay and compares file hashes against the recorded snapshot.
 - **Modified proof:** run `lake build` and `python3 replay.py`. Import new modules through [Praxis.lean](Praxis.lean). Name the theorem and explain any changes to its hypotheses. Keep the original statement visible if proposing a weaker claim.
-- **Full audit after edits:** `python3 verify.py --record` rewrites the index, audit log and checksums. Use it in a separate working copy and inspect the changes. `python3 replay.py --record` separately regenerates the CSV. An expected hash mismatch after editing is different from a failed proof.
+- **Full audit after edits:** classify new public statements in [the review table](新增声明分类.csv). `python3 verify.py --record` rewrites the index, audit log and checksums. Inspect the diff, then run `python3 verify.py` without flags. `python3 replay.py --record` separately regenerates the current CSV and JSONL. An expected hash mismatch after editing is different from a failed proof.
 
 ## 中文指南
+
+请只提交有权按[相应许可](LICENSE)公开的成果，单列第三方引文、数据和来源。代码与 Lean 证明按 GPL-3.0-only，原创文稿和研究记录按 CC BY-SA 4.0，标志除外。
 
 ### 从一个可以核对的问题开始
 
@@ -93,7 +99,7 @@ Credit the people who posed the question, supplied evidence, found an error or c
 
 ### 怎样核验数学工作
 
-- **数值复算：** `python3 replay.py` 只用 Python 标准库。对照 `双逐期减半` 和 `双常量 .2` 两条路径，前者的甲部门份额趋于 0.41，利润率差保持为正。
+- **数值复算：** `python3 replay.py` 用标准库核对两张表和支付流水。`python3 benchmark.py` 单独展示七条旧基准路径。运行 `python3 -m unittest discover -s tests` 检查反事实。
 - **未修改的副本：** 安装 Git、Python 3.9 或更高版本和 [elan](https://lean-lang.org/install/)，先运行 `lake exe cache get`，再运行 `python3 verify.py`。后者构建工程、核对固定版本和公理依赖、执行复算，并与存档校验值比对。
 - **修改证明后：** 运行 `lake build` 和 `python3 replay.py`。新模块应能从 [Praxis.lean](Praxis.lean) 导入。说明定理名称及假设的变化。若建议弱化命题，请保留原命题供比较。
-- **修改后做完整审计：** `python3 verify.py --record` 会重写索引、复核记录和校验值。请在单独的工作副本中运行并核对差异。`python3 replay.py --record` 单独更新 CSV。编辑导致的校验值变化与证明失败是两回事。
+- **修改后做完整审计：** 新增公开命题须在[分类表](新增声明分类.csv)说明主要作用。`python3 verify.py --record` 更新索引、复核记录和校验值。请检查差异，再运行不带参数的 `python3 verify.py`。`python3 replay.py --record` 单独更新新实验的 CSV 和 JSONL。编辑导致的校验值变化与证明失败是两回事。

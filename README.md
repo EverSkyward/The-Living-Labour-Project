@@ -6,6 +6,8 @@
 
 [简体中文](README.zh-CN.md) · [How to join](#how-to-join) · [Research questions](#research-questions) · [Research programme](#what-we-are-reconstructing) · [Contributor guide](CONTRIBUTING.md) · [Proof index](证明索引.md)
 
+[![Verify](https://github.com/EverSkyward/The-Living-Labour-Project/actions/workflows/verify.yml/badge.svg)](https://github.com/EverSkyward/The-Living-Labour-Project/actions/workflows/verify.yml) · [Live discussions and handovers](研究任务.md) · [Licensing](LICENSE)
+
 The Living Labour Project is an open, collaborative effort to reconstruct Marxist political economy from the standpoint of **living labour**. A capitalist buys the right to use a worker’s capacity to work for a limited time. What workers actually do in that time, how they create new value, and what it takes to renew their capacity to work are the starting points of our inquiry.
 
 > How do the social relations that people create through their own activity come to confront them as independent powers? Under what conditions can people change those relations?
@@ -13,6 +15,20 @@ The Living Labour Project is an open, collaborative effort to reconstruct Marxis
 **We study living labour through our own collective labour.** Workers, readers of Marx, historians, philosophers and mathematicians can all question one another’s claims. We bring close readings of original texts together with workplace inquiry and use modern mathematics and the Lean 4 proof assistant to check specific deductions. Our goal is a rigorous theory that working people can understand, test and help develop.
 
 **First visit?** [Pick a question](#research-questions) and reply in **Issues** in English or Chinese. A passage, a workplace observation or a counterexample is enough to begin. No programming experience, academic affiliation or AI subscription is required.
+
+## Research papers and working notes
+
+The full working texts are in Chinese. Each distinguishes our claims, the textual evidence, assumptions introduced for a particular experiment, deductions and unanswered questions.
+
+| Read | Question |
+|---|---|
+| [Seven-part programme · 研究总纲](研究总纲.md) | How do we get from commodity production to wages, reproduction, competition, income forms and historical change? |
+| [Philosophy, dialectics and mathematics · 方法](哲学、辩证法与数学.md) | Which abstractions arise in social practice, and which did we impose? How can a counterexample change the question? |
+| [Mathematical tools · 工具与理由](数学工具.md) | Why use recurrence, compactness or a stability argument? When would delay equations, probability and empirical methods become necessary? |
+| [Production, realisation and transformation · 算例与推导](生产、实现与转形.md) | Who pays for nine loaves, who replaces the ovens, and what happens if an order is cancelled? |
+| [Review and corrections · 评议与复核](评议与复核.md) | What was circular in the old example? Which claims have been narrowed, tested or proved? |
+
+**A result worth challenging:** the initial sales, budgets and next capital shares can be identical and both aggregate equalities can hold, yet the next profit-rate gap can shrink under one spending rule and widen under another. [The proof](Praxis/Receipts.lean) identifies exactly which orders differ. This makes the response of buyers a question for investigation.
 
 ## A first problem: what can a profit statement tell us?
 
@@ -31,7 +47,7 @@ In A, workers create 8 in new value, of which 4 is surplus. In B, they create 6,
 
 Now suppose a bookkeeper points out that the payroll is available separately. What can we recover if we add it? Which assumptions make that possible? And even if everyone knows how the surplus arose, why might the return on *total capital advanced* still govern investment?
 
-This is where the collective research begins. We need to distinguish what **our model leaves out** from what **the social form of profit itself obscures**. The proof settles a question about information. The economic explanation of inversion and fetishism remains open.
+The ledger proof concerns information. [A separate example with full disclosure](Praxis/Workshop.lean) shows how the obligation to pay a charge on total advances can select between investments even when everyone knows how the surplus arose. The historical origin of the profit form requires its own explanation.
 
 ## How to join
 
@@ -49,8 +65,8 @@ You may challenge the question itself. Independent replications are welcome even
 | **LLP-01** | Profit and surplus value | Revisit the example above with a separate wage bill. Identify an assumption on which your answer depends. |
 | **LLP-02** | Marx’s letter to Engels, 30 April 1868 | Compare one passage on profit and surplus value with a translation. Give the edition, location and the difference it makes to the argument. |
 | **LLP-03** | Working time and the reproduction of labour-power | Compare two shift schedules with equal total hours but different rest intervals. Explain what a [daily time budget](Praxis/Renewal.lean#L61-L75) captures and what it misses. |
-| **LLP-04** | Machinery and the working day | Give a case in which a machine saves labour but costs more than the wages it replaces. Specify output, service life and the [two comparisons](Praxis/Mediation.lean#L66-L74). |
-| **LLP-05** | Competition and profit rates | Compare [constant and halving limits on expansion](replay.py#L202-L212). Which constraint stops firms from acting on the profit-rate gap? |
+| **LLP-04** | Machinery and the working day | Give a case in which a machine saves labour but costs more than the wages it replaces. Specify output, service life and the [two comparisons](Praxis/Machinery.lean). |
+| **LLP-05** | Competition and profit rates | Compare [constant and halving limits on expansion](benchmark.py#L202-L212) with [orders, delayed delivery and entry barriers](replay.py). What stops actual investment? |
 | **LLP-06** | Independent verification | Reproduce the numerical example or rebuild the Lean project in a fresh checkout. Report versions, results and any discrepancy. |
 | **LLP-07** | Public education | Explain one finding to a reader unfamiliar with political economy. Record a question from that reader that made you revise the explanation. |
 | **LLP-08** | Dialectics and economic forms | Suppose everyone knows the full production history of both firms. Describe one investment decision that would still depend on the rate of profit. What gives that measure its practical force? |
@@ -79,14 +95,15 @@ We develop the economic argument from first principles, without deriving wages, 
 
 ## What has been checked?
 
-This is a research programme in progress. The [local verification record](复核记录.txt) covers **20 Lean modules, 196 public theorems and lemmas**, and a numerical replay of **seven paths of 100 periods each**. These counts describe the present formal work, not the completion of the theory.
+The [verification record](复核记录.txt) covers **26 project modules including the entry point and 240 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The numerical work includes 16 three-sector scenarios, a two-service experiment and the original 700-row scalar benchmark.
 
 | Question | Where to look | Scope |
 |---|---|---|
 | Does hiring determine how much new value is created? | [Living](Praxis/Living.lean#L7-L60) | The model permits different uses of labour-power under the same contract. |
 | When does surplus labour occur? | [When](Praxis/When.lean#L4-L43) | The calculation separates work from later transactions. The ordering of equivalent portions of the working day is a convention. |
 | Which aggregate equalities are imposed? | [Social](Praxis/Social.lean#L25-L43) | Total price = total value and total profit = total surplus value are simultaneous **premises** for each admissible period of the transformation model. Their feasibility and preservation require separate arguments. |
-| Do profit rates converge? | [Circuits](Praxis/Circuits.lean#L164-L197) · [Tail](Praxis/Tail.lean#L10-L18) | A two-sector example gives a necessary and sufficient condition under specified trading, reinvestment, material and staffing rules. It does not establish a universal law of convergence. |
+| Can production repeat? | [Reproduction](Praxis/Reproduction.lean) · [transactions](订单与支付.jsonl) | For a specified family, the same age structure returns and a sharp initial cash threshold permits the payment sequence to repeat. |
+| Do profit rates converge? | [Receipts](Praxis/Receipts.lean) · [Orders](Praxis/Orders.lean) | Funded service orders give a conditional convergence theorem and a reversal under different spending. The [legacy example](Praxis/Circuits.lean) treats capacities as given. |
 
 Lean checks what follows from the definitions and hypotheses. Textual interpretation, historical evidence and the economic adequacy of those hypotheses remain open to independent criticism.
 
@@ -98,7 +115,7 @@ From the repository root, run the numerical examples with Python 3.9 or later an
 python3 replay.py
 ```
 
-Look for `双常量 .2` (both expansion limits fixed) and `双逐期减半` (both limits halved each period). After 100 periods, the first profit-rate gap rounds to zero; the second is about **0.11172**, or **11.17 percentage points**.
+Compare `轮替` (replacement), `留存扩产` (expansion with retained funds) and `买主撤单` (a cancelled order). The output gives active advances and both aggregate residuals for every period. `python3 benchmark.py` displays the old fixed and halving capacity paths separately. Run `python3 -m unittest discover -s tests` for the behavioural checks.
 
 For the full check, also install Git and [Lean via elan](https://lean-lang.org/install/). The repository pins Lean 4.24.0 and the mathlib revision. On an unchanged checkout:
 
@@ -107,6 +124,8 @@ lake exe cache get
 python3 verify.py
 ```
 
-The [contributor guide](CONTRIBUTING.md) explains how to submit work, review a claim and check a modified proof. The [numerical table](交割与改投.csv) and verification messages use Chinese headings.
+See the [contributor guide](CONTRIBUTING.md), [current table](生产与实现.csv), [legacy table](交割与改投.csv) and [CI history](https://github.com/EverSkyward/The-Living-Labour-Project/actions). The tables and verification messages use Chinese headings.
+
+Software and Lean proofs: [GPL-3.0-only](GPL-3.0-only.txt). Original writing and research records: [CC BY-SA 4.0](CC-BY-SA-4.0.txt). See [scope and exclusions](LICENSE) for the logo and third-party materials.
 
 *Where one person leaves off, another can begin.*

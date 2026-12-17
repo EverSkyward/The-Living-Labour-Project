@@ -1,0 +1,9 @@
+*.lean text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.csv -text whitespace=cr-at-eol
+CC-BY-SA-4.0.txt -text whitespace=-blank-at-eof
+lean-toolchain text eol=lf

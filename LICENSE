@@ -1,0 +1,38 @@
+The Living Labour Project · 活劳动计划
+
+Copyright (c) 2026 The Living Labour Project contributors, for the parts
+in which they hold rights. The following grants apply by subject matter.
+
+1. Software, including Lean source and proofs, Python source, tests, build
+   files and CI scripts: GNU General Public License version 3 only
+   (SPDX: GPL-3.0-only). See GPL-3.0-only.txt. The software is distributed
+   in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+   even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR
+   PURPOSE. See the GNU General Public License for more details.
+
+2. Original prose, learning materials, documentation, contribution templates,
+   original tables, annotations and research records: Creative Commons
+   Attribution-ShareAlike 4.0 International (SPDX: CC-BY-SA-4.0), to the
+   extent protected. See CC-BY-SA-4.0.txt. Please credit the named authors
+   and the project, link to the source revision and licence, and indicate
+   changes. Source code embedded in prose retains its software licence.
+
+3. The project logo and other identity artwork are excluded. Third-party
+   material, quotations, translations, dependencies and the licence texts
+   themselves retain their respective terms. No rights in them are granted
+   here. Facts, ideas and mathematical results as such are not made exclusive
+   by this notice. Applicable exceptions and limitations are unaffected.
+
+Project: https://github.com/EverSkyward/The-Living-Labour-Project
+https://www.gnu.org/licenses/gpl-3.0.html
+https://creativecommons.org/licenses/by-sa/4.0/
+
+仅在各贡献者有权许可的范围内：
+一、软件（含 Lean 源码与证明、Python、测试、构建和持续核验脚本）按
+GNU GPL 第 3 版（仅此版本）许可，不提供担保。见 GPL-3.0-only.txt。
+二、原创文稿、教材、说明、投稿模板、原创表格、注释和研究记录中受保护的
+部分按 CC BY-SA 4.0 国际版许可。请保留作者与计划署名、原版及许可链接，
+标明修改；分享改编作品须遵守相同方式共享条款。文中所引代码沿用软件许可。
+见 CC-BY-SA-4.0.txt。
+三、标志等识别图形不在许可内。第三方作品、引文、译本、依赖和许可文本
+各按原有条件处理。本声明不独占事实、思想和数学结论，不限制法定例外。
