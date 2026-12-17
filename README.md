@@ -1,2 +1,112 @@
-# The-Living-Labour-Project
-An open, collaborative effort to reconstruct Marxist political economy from the standpoint of living labour, grounded in materialist dialectics and supported by formal proofs in Lean 4.
+<img align="right" src="活劳动计划标志/头像-朱红.png" width="88" alt="The Living Labour Project">
+
+# The Living Labour Project · 活劳动计划
+
+*To understand the world we create, and to transform it.*
+
+[简体中文](README.zh-CN.md) · [How to join](#how-to-join) · [Research questions](#research-questions) · [Research programme](#what-we-are-reconstructing) · [Contributor guide](CONTRIBUTING.md) · [Proof index](证明索引.md)
+
+The Living Labour Project is an open, collaborative effort to reconstruct Marxist political economy from the standpoint of **living labour**. A capitalist buys the right to use a worker’s capacity to work for a limited time. What workers actually do in that time, how they create new value, and what it takes to renew their capacity to work are the starting points of our inquiry.
+
+> How do the social relations that people create through their own activity come to confront them as independent powers? Under what conditions can people change those relations?
+
+**We study living labour through our own collective labour.** Workers, readers of Marx, historians, philosophers and mathematicians can all question one another’s claims. We bring close readings of original texts together with workplace inquiry and use modern mathematics and the Lean 4 proof assistant to check specific deductions. Our goal is a rigorous theory that working people can understand, test and help develop.
+
+**First visit?** [Pick a question](#research-questions) and reply in **Issues** in English or Chinese. A passage, a workplace observation or a counterexample is enough to begin. No programming experience, academic affiliation or AI subscription is required.
+
+## A first problem: what can a profit statement tell us?
+
+Two firms each advance 16, incur costs of 16 and receive 20 from sales. Both report a profit of 4 and a profit rate of 25%. Must their rates of surplus value also be the same?
+
+Consider two possible production histories, in a common monetary unit. Assume that goods sell at their values and costs consist of the value transferred from the means of production plus wages paid at the value of labour-power.
+
+The **rate of profit** compares profit with the total capital advanced. The **rate of surplus value** compares two parts of the new value workers create: the surplus and the portion equivalent to the value of their labour-power.
+
+| Production history | Value transferred from means of production | New value created by living labour | Necessary portion | Surplus value | Rate of surplus value |
+|---|---:|---:|---:|---:|---:|
+| A | 12 | 8 | 4 | 4 | 4 / 4 = 100% |
+| B | 14 | 6 | 2 | 4 | 4 / 2 = 200% |
+
+In A, workers create 8 in new value, of which 4 is surplus. In B, they create 6, of which 4 is surplus. The same profit of 4 therefore coexists with two different rates of surplus value. [The formal proof](Praxis/Measure.lean#L64-L73) shows that **no rule using only capital advanced, costs and sales can always recover that rate**.
+
+Now suppose a bookkeeper points out that the payroll is available separately. What can we recover if we add it? Which assumptions make that possible? And even if everyone knows how the surplus arose, why might the return on *total capital advanced* still govern investment?
+
+This is where the collective research begins. We need to distinguish what **our model leaves out** from what **the social form of profit itself obscures**. The proof settles a question about information. The economic explanation of inversion and fetishism remains open.
+
+## How to join
+
+1. **Find a question.** Choose an ID below or propose your own. Search the repository’s **Issues** by ID. These IDs identify research questions, not GitHub issue numbers.
+2. **Join or start a thread.** Comment on an existing issue or choose **Issues → New issue**. Select **Research question or contribution** if prompted. A useful first message is: `[LLP-01] I will check what changes if the wage bill is known. I can contribute a worked example.`
+3. **Share something another person can check.** Post a short finding directly in the thread. For a longer note, translation, dataset or proof, open a pull request and link the issue. A failed attempt with a precise obstacle is useful.
+4. **Leave a handover.** State what you checked, which assumptions you used, what remains uncertain and one concrete next step. Credit earlier contributions by linking to them.
+
+You may challenge the question itself. Independent replications are welcome even when someone else is already working on it. See the [worked example of a contribution](CONTRIBUTING.md#start-with-one-checkable-claim).
+
+## Research questions
+
+| ID | Starting point | A useful first contribution |
+|---|---|---|
+| **LLP-01** | Profit and surplus value | Revisit the example above with a separate wage bill. Identify an assumption on which your answer depends. |
+| **LLP-02** | Marx’s letter to Engels, 30 April 1868 | Compare one passage on profit and surplus value with a translation. Give the edition, location and the difference it makes to the argument. |
+| **LLP-03** | Working time and the reproduction of labour-power | Compare two shift schedules with equal total hours but different rest intervals. Explain what a [daily time budget](Praxis/Renewal.lean#L61-L75) captures and what it misses. |
+| **LLP-04** | Machinery and the working day | Give a case in which a machine saves labour but costs more than the wages it replaces. Specify output, service life and the [two comparisons](Praxis/Mediation.lean#L66-L74). |
+| **LLP-05** | Competition and profit rates | Compare [constant and halving limits on expansion](replay.py#L202-L212). Which constraint stops firms from acting on the profit-rate gap? |
+| **LLP-06** | Independent verification | Reproduce the numerical example or rebuild the Lean project in a fresh checkout. Report versions, results and any discrepancy. |
+| **LLP-07** | Public education | Explain one finding to a reader unfamiliar with political economy. Record a question from that reader that made you revise the explanation. |
+| **LLP-08** | Dialectics and economic forms | Suppose everyone knows the full production history of both firms. Describe one investment decision that would still depend on the rate of profit. What gives that measure its practical force? |
+
+**Example of a handover:** “LLP-03. Both schedules total 20 hours over two days: 15 + 5 versus 10 + 10. With four hours of other commitments and eight hours required for rest each day, the first schedule falls three hours short on day one. The totals hide this. Can a later surplus of time offset the earlier loss? The arithmetic alone cannot answer that.”
+
+## What we are reconstructing
+
+We distinguish **labour-power**, a person’s capacity to work, from **living labour**, the activity through which that capacity is exercised. Signing a contract, working a shift and recovering enough to work another shift are different events. The conditions that bring workers and owners of the means of production back into this relation also have a history.
+
+We follow the **purchase, use and reproduction of labour-power** through three connected problems:
+
+- **Production.** How does privately performed labour count as social labour? How does surplus labour arise during production, and how do its formation, the sale of goods, payment and reinvestment differ in time?
+- **Economic forms.** Why does the value of labour-power appear as the price of labour? Why does surplus value appear as a return on capital as a whole? What practical force do these forms acquire in competition?
+- **Reproduction and change.** How does one cycle of production recreate the conditions for the next? How can accumulation continue while undermining the conditions of workers’ lives? When do shortages, credit or conflict interrupt the process?
+
+One long-term question connects all three: **how do a general rate of profit and prices of production emerge through competition?** We follow firms from sales receipts and decisions to move capital between sectors to the materials and workers actually available for the next round of production. The gap between a plan and what can be carried out may itself help explain why profit rates fail to converge.
+
+### How we work
+
+Our principal texts are Marx’s *Capital*, *Theories of Surplus Value* and the *Grundrisse* (1857–58). We draw on Marx, Engels, Lenin and Mao in studying materialist dialectics, historical materialism and the theory of knowledge.
+
+We start with a concrete practice, isolate a relation, then return to the practice to see what the abstraction missed. A shift schedule, for example, lets us calculate time available for rest. To find out whether workers actually recover, we have to ask about commuting, care work, the intensity of the shift and workers’ own experience. Those answers can change the question we formalise.
+
+We develop the economic argument from first principles, without deriving wages, investment or production from a fixed basket of wage goods or using input–output matrices. For each equation we ask: **who does what, under which material conditions and social relations, for this equation to hold?**
+
+## What has been checked?
+
+This is a research programme in progress. The [local verification record](复核记录.txt) covers **20 Lean modules, 196 public theorems and lemmas**, and a numerical replay of **seven paths of 100 periods each**. These counts describe the present formal work, not the completion of the theory.
+
+| Question | Where to look | Scope |
+|---|---|---|
+| Does hiring determine how much new value is created? | [Living](Praxis/Living.lean#L7-L60) | The model permits different uses of labour-power under the same contract. |
+| When does surplus labour occur? | [When](Praxis/When.lean#L4-L43) | The calculation separates work from later transactions. The ordering of equivalent portions of the working day is a convention. |
+| Which aggregate equalities are imposed? | [Social](Praxis/Social.lean#L25-L43) | Total price = total value and total profit = total surplus value are simultaneous **premises** for each admissible period of the transformation model. Their feasibility and preservation require separate arguments. |
+| Do profit rates converge? | [Circuits](Praxis/Circuits.lean#L164-L197) · [Tail](Praxis/Tail.lean#L10-L18) | A two-sector example gives a necessary and sufficient condition under specified trading, reinvestment, material and staffing rules. It does not establish a universal law of convergence. |
+
+Lean checks what follows from the definitions and hypotheses. Textual interpretation, historical evidence and the economic adequacy of those hypotheses remain open to independent criticism.
+
+## Reproduce the work
+
+From the repository root, run the numerical examples with Python 3.9 or later and its standard library:
+
+```sh
+python3 replay.py
+```
+
+Look for `双常量 .2` (both expansion limits fixed) and `双逐期减半` (both limits halved each period). After 100 periods, the first profit-rate gap rounds to zero; the second is about **0.11172**, or **11.17 percentage points**.
+
+For the full check, also install Git and [Lean via elan](https://lean-lang.org/install/). The repository pins Lean 4.24.0 and the mathlib revision. On an unchanged checkout:
+
+```sh
+lake exe cache get
+python3 verify.py
+```
+
+The [contributor guide](CONTRIBUTING.md) explains how to submit work, review a claim and check a modified proof. The [numerical table](交割与改投.csv) and verification messages use Chinese headings.
+
+*Where one person leaves off, another can begin.*
