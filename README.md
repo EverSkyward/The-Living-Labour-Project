@@ -26,7 +26,9 @@ The full working texts are in Chinese. Each distinguishes our claims, the textua
 |---|---|
 | [Seven-part programme · 研究总纲](研究总纲.md) | How do we get from commodity production to wages, reproduction, competition, income forms and historical change? |
 | [Marx, Engels and Lenin in Chinese translation · 原本与中译](原本与中译.md) | **Whenever a Chinese translation differs from the original, we follow the original.** Why do wages appear to pay for all labour? Does social validity require prior agreement? |
-| [Philosophy, dialectics and mathematics · 方法](哲学、辩证法与数学.md) | Who decides whether there is a ninth hour? What does the struggle over the working day tell us about the unity of opposites, measure and historical change? |
+| [Philosophy, dialectics and mathematics · 方法](哲学、辩证法与数学.md) | How does the unity of opposites apply to the relation between unity and opposition themselves? What does the struggle over the working day tell us about historical change? |
+| [Living labour and the reproduction of capital · 活劳动与资本的再生产](活劳动与资本的再生产.md) | Two weavers work eight hours each. Why might four hours fail to count as social labour in one case, yet create surplus value in the other? |
+| [Surplus labour under socialism · 社会主义时期的剩余劳动](社会主义时期的剩余劳动.md) | If both kinds of labour are necessary, why distinguish them? Who decides to build another loom, and who gets the time it saves? |
 | [Mathematical tools · 工具与理由](数学工具.md) | Why use recurrence, compactness or a stability argument? When would delay equations, probability and empirical methods become necessary? |
 | [Production, realisation and transformation · 算例与推导](生产、实现与转形.md) | Who pays for nine loaves, who replaces the ovens, and what happens if an order is cancelled? |
 | [Review and corrections · 评议与复核](评议与复核.md) | What was circular in the old example? Which claims have been narrowed, tested or proved? |
@@ -88,11 +90,13 @@ We follow the **purchase, use and reproduction of labour-power** through three c
 
 One long-term question connects all three: **how do a general rate of profit and prices of production emerge through competition?** We follow firms from sales receipts and decisions to move capital between sectors to the materials and workers actually available for the next round of production. The gap between a plan and what can be carried out may itself help explain why profit rates fail to converge.
 
+**Our goal is communism.** Producers who collectively control the means of production still need to provide for contingencies and expand production. [Surplus labour in this general sense remains necessary under socialism, but its social meaning changes.](社会主义时期的剩余劳动.md#必要劳动扩大了剩余劳动还在吗) Can workers decide how much to set aside and what to use it for, correct decisions that go wrong, and turn the time saved into time for everyone’s free development?
+
 ### How we work
 
 Our principal texts are Marx’s *Capital*, *Theories of Surplus Value* and the *Grundrisse* (1857–58). We draw on Marx, Engels, Lenin and Mao in studying materialist dialectics, historical materialism and the theory of knowledge.
 
-**We take the unity of opposites to be the single fundamental law of dialectics.** How does the same sale of labour-power give capitalists grounds to extend the working day and workers grounds to limit it? Once hours are limited, why might the struggle shift to the intensity of work? We examine the relations between quality and quantity, affirmation and negation, through the development of such contradictions. [Start with two identical time sheets.](哲学、辩证法与数学.md)
+**We take dialectics to have one fundamental law, the unity of opposites, and infinitely many specific laws.** See Yunzhi Ling’s arguments on [self-reference in dialectics](哲学、辩证法与数学.md#辩证法的自指涉) and [absolute and relative truth](哲学、辩证法与数学.md#绝对真理与相对真理). How does the same sale of labour-power give capitalists grounds to extend the working day and workers grounds to limit it? Once hours are limited, why might the struggle shift to the intensity of work? [Start with two identical time sheets.](哲学、辩证法与数学.md)
 
 A schedule shows gaps between shifts. Workers can tell us whether they are free to leave, go home or rest. Comparing their accounts helps us distinguish paid hours from the time actually at the employer’s disposal. Testing that distinction against the next round of scheduling can change the question we formalise.
 
