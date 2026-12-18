@@ -25,7 +25,7 @@ The full working texts are in Chinese. Each distinguishes our claims, the textua
 | Read | Question |
 |---|---|
 | [Seven-part programme · 研究总纲](研究总纲.md) | How do we get from commodity production to wages, reproduction, competition, income forms and historical change? |
-| [Philosophy, dialectics and mathematics · 方法](哲学、辩证法与数学.md) | Which abstractions arise in social practice, and which did we impose? How can a counterexample change the question? |
+| [Philosophy, dialectics and mathematics · 方法](哲学、辩证法与数学.md) | Who decides whether there is a ninth hour? What does the struggle over the working day tell us about the unity of opposites, measure and historical change? |
 | [Mathematical tools · 工具与理由](数学工具.md) | Why use recurrence, compactness or a stability argument? When would delay equations, probability and empirical methods become necessary? |
 | [Production, realisation and transformation · 算例与推导](生产、实现与转形.md) | Who pays for nine loaves, who replaces the ovens, and what happens if an order is cancelled? |
 | [Review and corrections · 评议与复核](评议与复核.md) | What was circular in the old example? Which claims have been narrowed, tested or proved? |
@@ -91,7 +91,9 @@ One long-term question connects all three: **how do a general rate of profit and
 
 Our principal texts are Marx’s *Capital*, *Theories of Surplus Value* and the *Grundrisse* (1857–58). We draw on Marx, Engels, Lenin and Mao in studying materialist dialectics, historical materialism and the theory of knowledge.
 
-We start with a concrete practice, isolate a relation, then return to the practice to see what the abstraction missed. A shift schedule, for example, lets us calculate time available for rest. To find out whether workers actually recover, we have to ask about commuting, care work, the intensity of the shift and workers’ own experience. Those answers can change the question we formalise.
+**We take the unity of opposites to be the single fundamental law of dialectics.** How does the same sale of labour-power give capitalists grounds to extend the working day and workers grounds to limit it? Once hours are limited, why might the struggle shift to the intensity of work? We examine the relations between quality and quantity, affirmation and negation, through the development of such contradictions. [Start with two identical time sheets.](哲学、辩证法与数学.md)
+
+A schedule shows gaps between shifts. Workers can tell us whether they are free to leave, go home or rest. Comparing their accounts helps us distinguish paid hours from the time actually at the employer’s disposal. Testing that distinction against the next round of scheduling can change the question we formalise.
 
 We develop the economic argument from first principles, without deriving wages, investment or production from a fixed basket of wage goods or using input–output matrices. For each equation we ask: **who does what, under which material conditions and social relations, for this equation to hold?**
 

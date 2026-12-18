@@ -1,5 +1,18 @@
 import Praxis.Basic
 
+/-!
+## What can be recovered from an observation?
+
+`factorsThrough_iff` asks whether the target is constant on each fibre of the
+observation map. The examples specify both the map and the possible histories.
+In the service example the common observation is imposed by definition and the
+two exploitation judgments are hypotheses.
+
+These results concern information loss. They do not explain how wage labour
+arises, why surplus value appears as profit on total capital, or why that form
+can govern decisions even when the entire production history is known.
+-/
+
 namespace Praxis.Appearance
 
 noncomputable section
