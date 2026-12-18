@@ -98,7 +98,7 @@ Our principal texts are Marx’s *Capital*, *Theories of Surplus Value* and the 
 
 **We take dialectics to have one fundamental law, the unity of opposites, and infinitely many specific laws.** See Yunzhi Ling’s arguments on [self-reference in dialectics](哲学、辩证法与数学.md#辩证法的自指涉) and [absolute and relative truth](哲学、辩证法与数学.md#绝对真理与相对真理). How does the same sale of labour-power give capitalists grounds to extend the working day and workers grounds to limit it? Once hours are limited, why might the struggle shift to the intensity of work? [Start with two identical time sheets.](哲学、辩证法与数学.md)
 
-A schedule shows gaps between shifts. Workers can tell us whether they are free to leave, go home or rest. Comparing their accounts helps us distinguish paid hours from the time actually at the employer’s disposal. Testing that distinction against the next round of scheduling can change the question we formalise.
+A schedule shows gaps between shifts. Workers can tell us whether they are free to leave, go home or rest. How do workers come to understand who controls that time, and how do they turn a common demand into a new rule for scheduling shifts? See [how practice gives rise to knowledge and how people act on it](物质、精神与实践.md). What workers learn can change the question we formalise.
 
 We develop the economic argument from first principles, without deriving wages, investment or production from a fixed basket of wage goods or using input–output matrices. For each equation we ask: **who does what, under which material conditions and social relations, for this equation to hold?**
 
