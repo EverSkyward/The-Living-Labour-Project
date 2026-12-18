@@ -16,6 +16,8 @@ The Living Labour Project is an open, collaborative effort to reconstruct Marxis
 
 **First visit?** [Pick a question](#research-questions) and reply in **Issues** in English or Chinese. A passage, a workplace observation or a counterexample is enough to begin. No programming experience, academic affiliation or AI subscription is required.
 
+**[Feedback and suggestions](https://github.com/EverSkyward/The-Living-Labour-Project/discussions/categories/意见与建议-feedback)** · Was a passage hard to follow? Does an example miss something about your work? [Leave a comment](https://github.com/EverSkyward/The-Living-Labour-Project/discussions/1) or [start a new discussion](https://github.com/EverSkyward/The-Living-Labour-Project/discussions/new?category=意见与建议-feedback). A sentence is enough, and you don’t need a research ID.
+
 ## Research papers and working notes
 
 The full working texts are in Chinese. Each distinguishes our claims, the textual evidence, assumptions introduced for a particular experiment, deductions and unanswered questions.

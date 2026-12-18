@@ -1,6 +1,6 @@
 # Contributing to the Living Labour Project · 参与活劳动计划
 
-[Research questions](README.md#research-questions) · [中文指南](#中文指南) · [首批研究问题](README.zh-CN.md#首批研究问题)
+[Research questions](README.md#research-questions) · [中文指南](#中文指南) · [首批研究问题](README.zh-CN.md#首批研究问题) · [Feedback · 意见与建议](https://github.com/EverSkyward/The-Living-Labour-Project/discussions/categories/意见与建议-feedback)
 
 [Live threads, dependencies and handovers · 接题、依赖与交接](研究任务.md) · [Licensing · 许可边界](LICENSE)
 

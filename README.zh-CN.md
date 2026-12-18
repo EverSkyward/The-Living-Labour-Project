@@ -16,6 +16,8 @@
 
 **第一次来？** 从[首批研究问题](#首批研究问题)里选一道，在 **Issues** 留言。一段原文、一条工作经验或一个反例都可以成为第一份贡献。中英文均可，不要求编程经验、学术机构背景或 AI 订阅。
 
+**[意见与建议](https://github.com/EverSkyward/The-Living-Labour-Project/discussions/categories/意见与建议-feedback)** · 哪段话读起来费劲？哪个例子和你的工作经历对不上？欢迎[直接留言](https://github.com/EverSkyward/The-Living-Labour-Project/discussions/1)或[单独发帖](https://github.com/EverSkyward/The-Living-Labour-Project/discussions/new?category=意见与建议-feedback)。不用研究编号，写一句话也可以。
+
 ## 研究稿与完整思路
 
 | 从这里读 | 这篇回答什么 |
