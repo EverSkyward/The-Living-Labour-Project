@@ -32,6 +32,8 @@ If a question grows too large, open a linked issue for one part. Name the claim 
 | Proof or counterexample | Exact claim, definitions, hypotheses, calculation or proof, and what remains true if the claim fails. |
 | Reproduction | Revision, environment, command, expected and actual result. For a failure, include the smallest example or first relevant error. |
 
+**Whenever a Chinese translation differs from the original, we follow the original.** Identify the version and the speaker. Give the original and the published translation side by side, with a locator for each. Label your own rendering and explain which inference changes. If the original wording is uncertain, record the variants and the evidence still needed. See [examples from Marx, Engels and Lenin](原本与中译.md).
+
 Distinguish **source, interpretation, assumption, deduction and observation**. For instance, a proof can be correct while the interpretation of one variable is disputed. If reviewing, identify which part you checked, how you checked it and what you would change. Link the affected claims.
 
 For a long thread, summarise the result in a comment with **Checked / Disputed / Next step / Credit**. Link the exact version, passage or calculation you reviewed. If a line of inquiry failed, keep the counterexample or the first unsupported step. People should be able to resume the work without repeating the failure.
@@ -82,6 +84,8 @@ Credit the people who posed the question, supplied evidence, found an error or c
 | 现实与历史案例 | 观察时段、单位、来源和局限。隐去可识别信息，虚构的例子注明为假设算例。 |
 | 证明与反例 | 原命题、定义、假设、计算或证明，以及命题不成立时仍可保留的结论。 |
 | 复算 | 版本、环境、命令、预期结果和实际结果。如失败，给出最小例子或首条相关错误。 |
+
+**凡中译本与原本不一致，一律以原本为准。** 请先说明哪一稿、谁的话。并列原文与所引中译，分别标出版本和位置；中译照录，改译另标“自译”，说明哪一步推论会改变。原字未定时，列出异文和仍需查明的依据。参看[马克思、恩格斯、列宁的校读实例](原本与中译.md)。
 
 请区分**原文、解释、假定、推论与观察**。一条推论在数学上成立，其中某个变量的经济含义仍可能有争议。复核者请说明核对了哪一层、怎样核对、建议修改什么，以及影响到哪些后续结论。
 

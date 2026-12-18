@@ -25,6 +25,7 @@ The full working texts are in Chinese. Each distinguishes our claims, the textua
 | Read | Question |
 |---|---|
 | [Seven-part programme · 研究总纲](研究总纲.md) | How do we get from commodity production to wages, reproduction, competition, income forms and historical change? |
+| [Marx, Engels and Lenin in Chinese translation · 原本与中译](原本与中译.md) | **Whenever a Chinese translation differs from the original, we follow the original.** Why do wages appear to pay for all labour? Does social validity require prior agreement? |
 | [Philosophy, dialectics and mathematics · 方法](哲学、辩证法与数学.md) | Who decides whether there is a ninth hour? What does the struggle over the working day tell us about the unity of opposites, measure and historical change? |
 | [Mathematical tools · 工具与理由](数学工具.md) | Why use recurrence, compactness or a stability argument? When would delay equations, probability and empirical methods become necessary? |
 | [Production, realisation and transformation · 算例与推导](生产、实现与转形.md) | Who pays for nine loaves, who replaces the ovens, and what happens if an order is cancelled? |
