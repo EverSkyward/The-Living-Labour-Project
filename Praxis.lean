@@ -1,5 +1,6 @@
 import Praxis.Appearance
 import Praxis.Circuits
+import Praxis.Cooperation
 import Praxis.Departments
 import Praxis.Limits
 import Praxis.Lots

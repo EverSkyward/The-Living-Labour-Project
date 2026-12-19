@@ -12,6 +12,8 @@ The Living Labour Project is an open, collaborative effort to reconstruct Marxis
 
 > How do the social relations that people create through their own activity come to confront them as independent powers? Under what conditions can people change those relations?
 
+**Mathematical reconstruction, Chapter 1 · [Living labour and social relations](活劳动与社会关系.md)** · Two workers build a fixture together. Yesterday the job required both of them. Can management now go ahead without one of them? We distinguish whose work is needed from whose consent is required, and show [what can be learned from incomplete records](活劳动与社会关系.md#只有几张旧记录怎么办). [Lean proofs](Praxis/Cooperation.lean)
+
 **[Living labour and inversion](活劳动与颠倒.md)** · A team of spinners finds a quicker way to join broken threads. The next morning, management uses it to set a higher quota. Whose productive power has grown? Who decides what to do with the time saved? Five studies follow this question from a page reference in Marx’s notebooks to a workers’ inquiry and the next shift.
 
 **We study living labour through our own collective labour.** Workers, readers of Marx, historians, philosophers and mathematicians can all question one another’s claims. We bring close readings of original texts together with workplace inquiry and use modern mathematics and the Lean 4 proof assistant to check specific deductions. Our goal is a rigorous theory that working people can understand, test and help develop.
@@ -109,7 +111,7 @@ A schedule shows gaps between shifts. Workers can tell us whether they are free 
 
 ## What has been checked?
 
-The [verification record](复核记录.txt) covers **26 project modules including the entry point and 240 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The 16 three-sector scenarios, the two-service experiment and the original 700-row scalar benchmark are [archived for review](生产、实现与转形.md#哪些假定要重新审查). The reconstruction does not rely on their parameters or results.
+The [verification record](复核记录.txt) covers **27 project modules including the entry point and 263 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The 16 three-sector scenarios, the two-service experiment and the original 700-row scalar benchmark are [archived for review](生产、实现与转形.md#哪些假定要重新审查). The reconstruction does not rely on their parameters or results.
 
 | Question | Where to look | Scope |
 |---|---|---|
