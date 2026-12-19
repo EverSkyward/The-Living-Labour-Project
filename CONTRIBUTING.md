@@ -38,7 +38,7 @@ Distinguish **source, interpretation, assumption, deduction and observation**. F
 
 For a long thread, summarise the result in a comment with **Checked / Disputed / Next step / Credit**. Link the exact version, passage or calculation you reviewed. If a line of inquiry failed, keep the counterexample or the first unsupported step. People should be able to resume the work without repeating the failure.
 
-**Scope of the reconstruction.** We use mathematical tools freely. We develop the economic argument independently of the economic results of mathematical Marxism, the neoclassical synthesis, neo-Ricardian economics, Sraffa and Laibman. If you question a premise, state it explicitly and show where a different choice would change the argument.
+**Scope of the reconstruction.** We use mathematical tools freely. We develop the economic argument independently of the economic results of mathematical Marxism, the neoclassical synthesis, neo-Ricardian economics, Sraffa and Laibman. We do not use input–output analysis, including equivalent formulations in equations or code. Show how the activities and social relations under study give rise to each quantity. If a crucial record is missing, state what can still be established, as in [the shift example](从签约到开工.md). If you question a premise, state it explicitly and show where a different choice would change the argument.
 
 ## Submit a file
 
@@ -91,7 +91,7 @@ Credit the people who posed the question, supplied evidence, found an error or c
 
 讨论较长时，用一条回复归纳**已核对／仍有争议／下一步／署名**，附上所核对的具体版本、段落或算式。走不通的路线也请留下反例或第一个缺乏根据的步骤，让下一位研究者可以从断点出发。
 
-**重构的范围。** 纯数学工具不限。经济论证由本计划独立构建，不采用数理马克思主义、新古典综合派、新李嘉图主义、斯拉法或莱布曼的经济学成果。任何人都可以质疑研究前提，请指出具体的前提，以及改变它会影响哪一步论证。
+**重构的范围。** 纯数学工具不限。经济论证由本计划独立构建，不采用数理马克思主义、新古典综合派、新李嘉图主义、斯拉法或莱布曼的经济学成果。不使用投入产出分析，包括把同一方法改写成方程或程序。请说明每个量从哪些现实活动和社会关系中取得；缺少关键记录时，写清还能确定什么，参看[停机和补班的例子](从签约到开工.md)。任何人都可以质疑研究前提，请指出具体的前提，以及改变它会影响哪一步论证。
 
 ### 怎样提交文件
 

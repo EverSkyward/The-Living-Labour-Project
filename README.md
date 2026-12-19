@@ -25,15 +25,16 @@ The full working texts are in Chinese. Each distinguishes our claims, the textua
 | Read | Question |
 |---|---|
 | [Seven-part programme · 研究总纲](研究总纲.md) | How do we get from commodity production to wages, reproduction, competition, income forms and historical change? |
+| [From hiring to work · 从签约到开工](从签约到开工.md) | A weaver is on site for eight hours and a loom is available for eight. Why might weaving last only four hours? Who decides whether to extend the shift? |
 | [Marx, Engels and Lenin in Chinese translation · 原本与中译](原本与中译.md) | **Whenever a Chinese translation differs from the original, we follow the original.** Why do wages appear to pay for all labour? Does social validity require prior agreement? |
 | [Philosophy, dialectics and mathematics · 方法](哲学、辩证法与数学.md) | How does the unity of opposites apply to the relation between unity and opposition themselves? What does the struggle over the working day tell us about historical change? |
 | [Living labour and the reproduction of capital · 活劳动与资本的再生产](活劳动与资本的再生产.md) | Two weavers work eight hours each. Why might four hours fail to count as social labour in one case, yet create surplus value in the other? |
 | [Surplus labour under socialism · 社会主义时期的剩余劳动](社会主义时期的剩余劳动.md) | If both kinds of labour are necessary, why distinguish them? Who decides to build another loom, and who gets the time it saves? |
 | [Mathematical tools · 工具与理由](数学工具.md) | Why use recurrence, compactness or a stability argument? When would delay equations, probability and empirical methods become necessary? |
-| [Production, realisation and transformation · 算例与推导](生产、实现与转形.md) | Who pays for nine loaves, who replaces the ovens, and what happens if an order is cancelled? |
+| [Production, realisation and transformation · 旧算例复核](生产、实现与转形.md) | Which results in the earlier bread and service examples depend on assumed recipes, conversions and orders? |
 | [Review and corrections · 评议与复核](评议与复核.md) | What was circular in the old example? Which claims have been narrowed, tested or proved? |
 
-**A result worth challenging:** the initial sales, budgets and next capital shares can be identical and both aggregate equalities can hold, yet the next profit-rate gap can shrink under one spending rule and widen under another. [The proof](Praxis/Receipts.lean) identifies exactly which orders differ. This makes the response of buyers a question for investigation.
+**Start with a breakdown.** A loom is out of service until noon. Management wants to make up four hours that evening. Two workers each have two hours of care duties and a shift starting at eight the next morning. Changing only the timing of care can leave room for four extra hours in one case and none in the other. [Check the schedules and the assumptions](从签约到开工.md#三丢掉的四小时能不能补回来).
 
 ## A first problem: what can a profit statement tell us?
 
@@ -71,7 +72,7 @@ You may challenge the question itself. Independent replications are welcome even
 | **LLP-02** | Marx’s letter to Engels, 30 April 1868 | Compare one passage on profit and surplus value with a translation. Give the edition, location and the difference it makes to the argument. |
 | **LLP-03** | Working time and the reproduction of labour-power | Compare two shift schedules with equal total hours but different rest intervals. Explain what a [daily time budget](Praxis/Renewal.lean#L61-L75) captures and what it misses. |
 | **LLP-04** | Machinery and the working day | Give a case in which a machine saves labour but costs more than the wages it replaces. Specify output, service life and the [two comparisons](Praxis/Machinery.lean). |
-| **LLP-05** | Competition and profit rates | Compare [constant and halving limits on expansion](benchmark.py#L202-L212) with [orders, delayed delivery and entry barriers](replay.py). What stops actual investment? |
+| **LLP-05** | Competition and profit rates | Trace a change of investment. When did the money move, when was equipment ready and when did work start? Where did the plan change? |
 | **LLP-06** | Independent verification | Reproduce the numerical example or rebuild the Lean project in a fresh checkout. Report versions, results and any discrepancy. |
 | **LLP-07** | Public education | Explain one finding to a reader unfamiliar with political economy. Record a question from that reader that made you revise the explanation. |
 | **LLP-08** | Dialectics and economic forms | Suppose everyone knows the full production history of both firms. Describe one investment decision that would still depend on the rate of profit. What gives that measure its practical force? |
@@ -94,17 +95,17 @@ One long-term question connects all three: **how do a general rate of profit and
 
 ### How we work
 
-Our principal texts are Marx’s *Capital*, *Theories of Surplus Value* and the *Grundrisse* (1857–58). We draw on Marx, Engels, Lenin and Mao in studying materialist dialectics, historical materialism and the theory of knowledge.
+Our principal texts are Marx’s *Capital*, *Theories of Surplus Value* and the *Grundrisse* (1857–58). We draw on Marx, Engels, Lenin, Stalin and Mao Zedong in our study of political economy, materialist dialectics, historical materialism and the theory of knowledge. See, for example, [the debate over necessary and surplus labour under socialism](社会主义时期的剩余劳动.md#两种劳动都必要能否因此舍弃这两个范畴).
 
-**We take dialectics to have one fundamental law, the unity of opposites, and infinitely many specific laws.** See Yunzhi Ling’s arguments on [self-reference in dialectics](哲学、辩证法与数学.md#辩证法的自指涉) and [absolute and relative truth](哲学、辩证法与数学.md#绝对真理与相对真理). How does the same sale of labour-power give capitalists grounds to extend the working day and workers grounds to limit it? Once hours are limited, why might the struggle shift to the intensity of work? [Start with two identical time sheets.](哲学、辩证法与数学.md)
+**We take dialectics to have one fundamental law, the unity of opposites, and infinitely many specific laws.** See the project founder’s arguments on [self-reference in dialectics](哲学、辩证法与数学.md#辩证法的自指涉) and [absolute and relative truth](哲学、辩证法与数学.md#绝对真理与相对真理). How does the same sale of labour-power give capitalists grounds to extend the working day and workers grounds to limit it? Once hours are limited, why might the struggle shift to the intensity of work? [Start with two identical time sheets.](哲学、辩证法与数学.md)
 
 A schedule shows gaps between shifts. Workers can tell us whether they are free to leave, go home or rest. How do workers come to understand who controls that time, and how do they turn a common demand into a new rule for scheduling shifts? See [how practice gives rise to knowledge and how people act on it](物质、精神与实践.md). What workers learn can change the question we formalise.
 
-We develop the economic argument from first principles, without deriving wages, investment or production from a fixed basket of wage goods or using input–output matrices. For each equation we ask: **who does what, under which material conditions and social relations, for this equation to hold?**
+**We reconstruct economic categories and quantitative relations from living labour, without using input–output analysis.** This applies equally to versions of the same method written as separate equations or computer routines. We do not derive wages, investment or production from a fixed basket of wage goods. For each equation we ask: **who does what, under which material conditions and social relations, for this equation to hold?** See [where the quantities come from](数学工具.md#数量关系从哪里来).
 
 ## What has been checked?
 
-The [verification record](复核记录.txt) covers **26 project modules including the entry point and 240 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The numerical work includes 16 three-sector scenarios, a two-service experiment and the original 700-row scalar benchmark.
+The [verification record](复核记录.txt) covers **26 project modules including the entry point and 240 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The 16 three-sector scenarios, the two-service experiment and the original 700-row scalar benchmark are [archived for review](生产、实现与转形.md#哪些假定要重新审查). The reconstruction does not rely on their parameters or results.
 
 | Question | Where to look | Scope |
 |---|---|---|
@@ -118,7 +119,7 @@ Lean checks what follows from the definitions and hypotheses. Textual interpreta
 
 ## Reproduce the work
 
-From the repository root, run the numerical examples with Python 3.9 or later and its standard library:
+[From hiring to work](从签约到开工.md) includes a pen-and-paper argument and a standalone Lean check. To reproduce the archived numerical examples, run the following from the repository root with Python 3.9 or later and its standard library:
 
 ```sh
 python3 replay.py
