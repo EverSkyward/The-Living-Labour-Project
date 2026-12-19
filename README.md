@@ -12,6 +12,8 @@ The Living Labour Project is an open, collaborative effort to reconstruct Marxis
 
 > How do the social relations that people create through their own activity come to confront them as independent powers? Under what conditions can people change those relations?
 
+**[Living labour and inversion](活劳动与颠倒.md)** · A team of spinners finds a quicker way to join broken threads. The next morning, management uses it to set a higher quota. Whose productive power has grown? Who decides what to do with the time saved? Five studies follow this question from a page reference in Marx’s notebooks to a workers’ inquiry and the next shift.
+
 **We study living labour through our own collective labour.** Workers, readers of Marx, historians, philosophers and mathematicians can all question one another’s claims. We bring close readings of original texts together with workplace inquiry and use modern mathematics and the Lean 4 proof assistant to check specific deductions. Our goal is a rigorous theory that working people can understand, test and help develop.
 
 **First visit?** [Pick a question](#research-questions) and reply in **Issues** in English or Chinese. A passage, a workplace observation or a counterexample is enough to begin. No programming experience, academic affiliation or AI subscription is required.
@@ -25,12 +27,14 @@ The full working texts are in Chinese. Each distinguishes our claims, the textua
 | Read | Question |
 |---|---|
 | [Seven-part programme · 研究总纲](研究总纲.md) | How do we get from commodity production to wages, reproduction, competition, income forms and historical change? |
+| [Inversion in production](颠倒为什么是生产方式的基础.md) · [From commodities to value and back to prices](两条道路和两次折返.md) | How does the collective power of labour come to govern workers? How does a change in price reach back into the workshop? |
+| [Manuscripts and calculations](手稿里改变判断的字和数.md) · [Workers’ inquiry](谁有时间成为那个认识世界的我们.md) · [Fetishism and the labour theory of value](劳动价值论怎样也会变成拜物教.md) | What can a payroll conceal? When does a theory reproduce the inversion it sets out to explain? |
 | [From hiring to work · 从签约到开工](从签约到开工.md) | A weaver is on site for eight hours and a loom is available for eight. Why might weaving last only four hours? Who decides whether to extend the shift? |
 | [Marx, Engels and Lenin in Chinese translation · 原本与中译](原本与中译.md) | **Whenever a Chinese translation differs from the original, we follow the original.** Why do wages appear to pay for all labour? Does social validity require prior agreement? |
 | [Philosophy, dialectics and mathematics · 方法](哲学、辩证法与数学.md) | How does the unity of opposites apply to the relation between unity and opposition themselves? What does the struggle over the working day tell us about historical change? |
 | [Living labour and the reproduction of capital · 活劳动与资本的再生产](活劳动与资本的再生产.md) | Two weavers work eight hours each. Why might four hours fail to count as social labour in one case, yet create surplus value in the other? |
 | [Surplus labour under socialism · 社会主义时期的剩余劳动](社会主义时期的剩余劳动.md) | If both kinds of labour are necessary, why distinguish them? Who decides to build another loom, and who gets the time it saves? |
-| [Mathematical tools · 工具与理由](数学工具.md) | Why use recurrence, compactness or a stability argument? When would delay equations, probability and empirical methods become necessary? |
+| [Mathematical tools · 工具与理由](数学工具.md#现在先研究什么) | What can the same accounts tell us about different working lives? When can two possible sequences of events make an impossible history if joined? |
 | [Production, realisation and transformation · 旧算例复核](生产、实现与转形.md) | Which results in the earlier bread and service examples depend on assumed recipes, conversions and orders? |
 | [Review and corrections · 评议与复核](评议与复核.md) | What was circular in the old example? Which claims have been narrowed, tested or proved? |
 
