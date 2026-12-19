@@ -30,6 +30,8 @@ The full working texts are in Chinese. Each distinguishes our claims, the textua
 |---|---|
 | [Seven-part programme · 研究总纲](研究总纲.md) | How do we get from commodity production to wages, reproduction, competition, income forms and historical change? |
 | [Inversion in production](颠倒为什么是生产方式的基础.md) · [From commodities to value and back to prices](两条道路和两次折返.md) | How does the collective power of labour come to govern workers? How does a change in price reach back into the workshop? |
+| [Reversible ratios and the measure of profit](公式可逆与利润的尺度.md) | If 6/12 and 6/6 are convertible, how can one expression obscure the wage relation? How does capital advanced become the basis for sharing in social surplus value? |
+| [Objections from the capital and value controversies](利润尺度的反例与边界.md) | Does the valuation of capital assume the answer? What changes with repeated turnover? Can a change of units rescue both totals? What is lost if labour magnitudes are omitted? |
 | [Manuscripts and calculations](手稿里改变判断的字和数.md) · [Workers’ inquiry](谁有时间成为那个认识世界的我们.md) · [Fetishism and the labour theory of value](劳动价值论怎样也会变成拜物教.md) | What can a payroll conceal? When does a theory reproduce the inversion it sets out to explain? |
 | [From hiring to work · 从签约到开工](从签约到开工.md) | A weaver is on site for eight hours and a loom is available for eight. Why might weaving last only four hours? Who decides whether to extend the shift? |
 | [Marx, Engels and Lenin in Chinese translation · 原本与中译](原本与中译.md) | **Whenever a Chinese translation differs from the original, we follow the original.** Why do wages appear to pay for all labour? Does social validity require prior agreement? |
@@ -59,7 +61,7 @@ In A, workers create 8 in new value, of which 4 is surplus. In B, they create 6,
 
 Now suppose a bookkeeper points out that the payroll is available separately. What can we recover if we add it? Which assumptions make that possible? And even if everyone knows how the surplus arose, why might the return on *total capital advanced* still govern investment?
 
-The ledger proof concerns information. [A separate example with full disclosure](Praxis/Workshop.lean) shows how the obligation to pay a charge on total advances can select between investments even when everyone knows how the surplus arose. The historical origin of the profit form requires its own explanation.
+The ledger proof concerns information. [A separate example with full disclosure](Praxis/Workshop.lean) shows how the obligation to pay a charge on total advances can select between investments even when everyone knows how the surplus arose. Remove the loan condition and consider [two competing orders](公式可逆与利润的尺度.md#不靠贷款门槛的两张订单). Why might tomorrow’s shift change even though neither order’s profit rate has moved?
 
 ## How to join
 
@@ -111,7 +113,7 @@ A schedule shows gaps between shifts. Workers can tell us whether they are free 
 
 ## What has been checked?
 
-The [verification record](复核记录.txt) covers **27 project modules including the entry point and 263 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The 16 three-sector scenarios, the two-service experiment and the original 700-row scalar benchmark are [archived for review](生产、实现与转形.md#哪些假定要重新审查). The reconstruction does not rely on their parameters or results.
+The [verification record](复核记录.txt) covers **27 project modules including the entry point and 273 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The 16 three-sector scenarios, the two-service experiment and the original 700-row scalar benchmark are [archived for review](生产、实现与转形.md#哪些假定要重新审查). The reconstruction does not rely on their parameters or results.
 
 | Question | Where to look | Scope |
 |---|---|---|

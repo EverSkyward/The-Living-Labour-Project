@@ -66,3 +66,13 @@ Cooperation.fits_under,D,有限放行材料与候选放行者范围相容的充�
 Cooperation.amended_iff,D,把改约后的开工条件分为可操作班组和新旧同意权
 Cooperation.possible_with,D,只掌握部分放行记录时至少一种相容旧制度允许新班组开工的判据
 Cooperation.certain_with,D,部分记录相容时每一种旧制度均允许新班组开工的判据
+Measure.share_and_rate,A,必要部分为正时剩余份额的范围及其与剩余价值率的双向换算
+Measure.same_questions,D,给定任意相同旁证时两种比率能唯一回答的提问完全相同
+Measure.same_share_yield_iff,D,两额相等的初步考察中同份额同利润率的条件及零剩余边界
+Measure.common_yield,A,逐期总量前提与实际等率下的共同水平及个别利润偏离分解
+Measure.alternative_use,D,两笔订单互斥时余款另用改变选择的界限与按利润率排序的条件
+Measure.funding_comparison,D,对全部可考察的出资变动结论相同当且仅当覆盖范围内的能力与放行交集相同
+Measure.annual_comparison,D,年度两额相等时年利润率与年剩余价值率及按全年必要部分算的剥削程度分别比较
+Measure.common_unit,D,本批售清且劳动量独立可比时同一正换算尺度能否同时容纳两总量
+Measure.sales_test,D,同批候选销售记录在独立交易条件和两总量下的准入判据
+Measure.sales_comparison,D,外部交易条件相同时两份生产记录对所有候选销售给出相同判断的充要条件（含全被排除）

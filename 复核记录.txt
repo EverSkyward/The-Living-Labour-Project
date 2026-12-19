@@ -2,7 +2,7 @@ Lean: 4.24.0
 mathlib: f897ebcf72cd16f89ab4577d0c826cd14afaafc7
 依赖：9 个 Git 版本与 lake-manifest.json 一致，跟踪文件无改动。
 Lake 构建通过。
-Praxis 项目模块 27（含入口）；持久常量 1367；索引定理和引理 263。
+Praxis 项目模块 27（含入口）；持久常量 1388；索引定理和引理 273。
 全部持久常量的传递公理依赖并集：Classical.choice, Quot.sound, propext
 范围：审计 Praxis 入口导入的全部项目模块及其持久常量，包括私有声明和生成辅助项；传递检查证明与定义的公理依赖。临时 example 随构建检查，但其未持久化的证明不参与常量审计或索引。源码禁用词扫描及构建警告检查是补充防线；词法扫描也检查注释和字符串，不能代替语义审计。本流程未独立重验外部库或 Lean 内核。
 replay.py 复算及数据比对通过。
@@ -143,6 +143,16 @@ Praxis.Measure.no_forward · 公理：Classical.choice, Quot.sound, propext
 Praxis.Measure.redénomination · 公理：Classical.choice, Quot.sound, propext
 Praxis.Measure.social_bridge · 公理：Classical.choice, Quot.sound, propext
 Praxis.Measure.not_pointwise · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.share_and_rate · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.same_questions · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.same_share_yield_iff · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.common_yield · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.alternative_use · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.funding_comparison · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.annual_comparison · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.common_unit · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.sales_test · 公理：Classical.choice, Quot.sound, propext
+Praxis.Measure.sales_comparison · 公理：Classical.choice, Quot.sound, propext
 Praxis.Mediation.residual · 公理：Classical.choice, Quot.sound, propext
 Praxis.Mediation.proportional_iff · 公理：Classical.choice, Quot.sound, propext
 Praxis.Mediation.sign_test · 公理：Classical.choice, Quot.sound, propext
