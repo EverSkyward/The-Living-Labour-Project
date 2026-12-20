@@ -7,7 +7,7 @@ namespace Praxis.Social
 variable {I : Type*} [Fintype I]
 
 /- c = socially necessary labour transferred; n = labour necessary for
-   reproduction; l = new socially effective labour, all in a fixed money unit.
+   normal reproduction, distinct from wages; l = new social labour, all in money.
    k is money cost USED, not the whole capital advanced. -/
 structure Period (I : Type*) where
   c : I → ℝ

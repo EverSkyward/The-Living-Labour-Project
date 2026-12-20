@@ -8,11 +8,21 @@
 
 [![Verify](https://github.com/EverSkyward/The-Living-Labour-Project/actions/workflows/verify.yml/badge.svg)](https://github.com/EverSkyward/The-Living-Labour-Project/actions/workflows/verify.yml) · [Live discussions and handovers](研究任务.md) · [Licensing](LICENSE)
 
-The Living Labour Project is an open, collaborative effort to reconstruct Marxist political economy from the standpoint of **living labour**. A capitalist buys the right to use a worker’s capacity to work for a limited time. What workers actually do in that time, how they create new value, and what it takes to renew their capacity to work are the starting points of our inquiry.
+**The Living Labour Project aims to carry forward Marx’s critique of political economy through a new Marxist–Leninist–Maoist revolution in economics.** Starting from living labour, we ask how economic life today gives rise to new forms of fetishism. We seek to build a science of political economy through the [sublation of earlier theories](在批判中扬弃旧理论.md): overcoming their limits while preserving and developing what they discovered.
+
+**Our new critique of political economy begins with the neoclassical synthesis.** [From the eraser to the unemployment rate](从橡皮擦到失业率.md) turns Samuelson’s challenge around. Erase the value column. How did the relations expressed in the columns you kept — wages, profit and capital advanced — come to govern production?
+
+**[An extra shift: overtime or a new hire?](多出一班要不要雇人.md)** Two firms have identical payrolls, hours and numbers of skilled workers. Why can only one fill a rush order without hiring? Follow a dispute over overtime pay into the Federal Reserve’s treatment of employment, wages and prices. [Four proofs](Praxis/Workweek.lean) · [Join the inquiry](研究任务.md#从新古典综合派开始)
+
+**No theory is perfect.** In the project founder’s view, [Marxism itself develops through successive revolutions in theory](在批判中扬弃旧理论.md#马克思主义自身怎样发展). This applies equally to the theory we are building today.
 
 > How do the social relations that people create through their own activity come to confront them as independent powers? Under what conditions can people change those relations?
 
+**[A courier waits six minutes less. Who gains those six minutes?](在批判中扬弃旧理论.md#少等了六分钟谁得到了这六分钟)** · Follow couriers’ work into a delivery estimate and back into the next job. How long does the journey take? Who sets the deadline? Who controls the time saved?
+
 **Mathematical reconstruction, Chapter 1 · [Living labour and social relations](活劳动与社会关系.md)** · Two workers build a fixture together. Yesterday the job required both of them. Can management now go ahead without one of them? We distinguish whose work is needed from whose consent is required, and show [what can be learned from incomplete records](活劳动与社会关系.md#只有几张旧记录怎么办). [Lean proofs](Praxis/Cooperation.lean)
+
+**Chapter 2 · [When does an hour count as an hour of social labour?](一小时怎样成为社会的一小时.md)** · A workshop saves an hour on one piece. Can the buyer pay an hour less for every piece? Follow the fixture from the shop floor to normal conditions of production, rival offers and [a shipment that can now be replaced](一小时怎样成为社会的一小时.md#夹具怎样使一批货变得可替代). [Lean proofs](Praxis/SocialTime.lean)
 
 **[Living labour and inversion](活劳动与颠倒.md)** · A team of spinners finds a quicker way to join broken threads. The next morning, management uses it to set a higher quota. Whose productive power has grown? Who decides what to do with the time saved? Five studies follow this question from a page reference in Marx’s notebooks to a workers’ inquiry and the next shift.
 
@@ -29,9 +39,12 @@ The full working texts are in Chinese. Each distinguishes our claims, the textua
 | Read | Question |
 |---|---|
 | [Seven-part programme · 研究总纲](研究总纲.md) | How do we get from commodity production to wages, reproduction, competition, income forms and historical change? |
+| A new critique of political economy · [I](从橡皮擦到失业率.md) · [II](多出一班要不要雇人.md) | When does [a calculation fail to explain its result](从橡皮擦到失业率.md#二把他的检验标准用回来)? Which of [two profit floors](多出一班要不要雇人.md#七两条利润底线) can cancel tomorrow’s shift? |
 | [Inversion in production](颠倒为什么是生产方式的基础.md) · [From commodities to value and back to prices](两条道路和两次折返.md) | How does the collective power of labour come to govern workers? How does a change in price reach back into the workshop? |
 | [Reversible ratios and the measure of profit](公式可逆与利润的尺度.md) | If 6/12 and 6/6 are convertible, how can one expression obscure the wage relation? How does capital advanced become the basis for sharing in social surplus value? |
-| [Objections from the capital and value controversies](利润尺度的反例与边界.md) | Does the valuation of capital assume the answer? What changes with repeated turnover? Can a change of units rescue both totals? What is lost if labour magnitudes are omitted? |
+| [Objections from the capital and value controversies](利润尺度的反例与边界.md) | [Where does Samuelson’s argument miss its target?](利润尺度的反例与边界.md#先算出价格就能抹去价值吗) Does computing prices first explain where profit comes from? [Which objections still stand?](利润尺度的反例与边界.md#六哪些诘难仍然成立) |
+| [When a capitalist miscalculates, who loses a shift?](资本家算错了谁停工.md) | Two firms count on the same sale. Even if both assess their chances correctly, why might a whole shift’s work go to waste? |
+| [What can a payroll tell us?](工资单能还原什么.md) | If subsistence costs halve and money wages stay put, how is the working day divided? What do the two aggregate equalities require when wages depart from the value of labour-power? |
 | [Manuscripts and calculations](手稿里改变判断的字和数.md) · [Workers’ inquiry](谁有时间成为那个认识世界的我们.md) · [Fetishism and the labour theory of value](劳动价值论怎样也会变成拜物教.md) | What can a payroll conceal? When does a theory reproduce the inversion it sets out to explain? |
 | [From hiring to work · 从签约到开工](从签约到开工.md) | A weaver is on site for eight hours and a loom is available for eight. Why might weaving last only four hours? Who decides whether to extend the shift? |
 | [Marx, Engels and Lenin in Chinese translation · 原本与中译](原本与中译.md) | **Whenever a Chinese translation differs from the original, we follow the original.** Why do wages appear to pay for all labour? Does social validity require prior agreement? |
@@ -59,7 +72,7 @@ The **rate of profit** compares profit with the total capital advanced. The **ra
 
 In A, workers create 8 in new value, of which 4 is surplus. In B, they create 6, of which 4 is surplus. The same profit of 4 therefore coexists with two different rates of surplus value. [The formal proof](Praxis/Measure.lean#L64-L73) shows that **no rule using only capital advanced, costs and sales can always recover that rate**.
 
-Now suppose a bookkeeper points out that the payroll is available separately. What can we recover if we add it? Which assumptions make that possible? And even if everyone knows how the surplus arose, why might the return on *total capital advanced* still govern investment?
+Now a bookkeeper produces the payroll. Under the stated assumptions, wages of 4 and 2 distinguish the cases. Relax those assumptions: [can the same wages and profits conceal different divisions of the working day?](工资单能还原什么.md#三工资单列以后能认出什么) Even if everyone knows how the surplus arose, why might the return on *total capital advanced* still govern investment?
 
 The ledger proof concerns information. [A separate example with full disclosure](Praxis/Workshop.lean) shows how the obligation to pay a charge on total advances can select between investments even when everyone knows how the surplus arose. Remove the loan condition and consider [two competing orders](公式可逆与利润的尺度.md#不靠贷款门槛的两张订单). Why might tomorrow’s shift change even though neither order’s profit rate has moved?
 
@@ -76,7 +89,7 @@ You may challenge the question itself. Independent replications are welcome even
 
 | ID | Starting point | A useful first contribution |
 |---|---|---|
-| **LLP-01** | Profit and surplus value | Revisit the example above with a separate wage bill. Identify an assumption on which your answer depends. |
+| **LLP-01** | Profit and surplus value | What independent evidence would distinguish [the two histories with identical payrolls](工资单能还原什么.md#三工资单列以后能认出什么)? |
 | **LLP-02** | Marx’s letter to Engels, 30 April 1868 | Compare one passage on profit and surplus value with a translation. Give the edition, location and the difference it makes to the argument. |
 | **LLP-03** | Working time and the reproduction of labour-power | Compare two shift schedules with equal total hours but different rest intervals. Explain what a [daily time budget](Praxis/Renewal.lean#L61-L75) captures and what it misses. |
 | **LLP-04** | Machinery and the working day | Give a case in which a machine saves labour but costs more than the wages it replaces. Specify output, service life and the [two comparisons](Praxis/Machinery.lean). |
@@ -113,7 +126,7 @@ A schedule shows gaps between shifts. Workers can tell us whether they are free 
 
 ## What has been checked?
 
-The [verification record](复核记录.txt) covers **27 project modules including the entry point and 273 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The 16 three-sector scenarios, the two-service experiment and the original 700-row scalar benchmark are [archived for review](生产、实现与转形.md#哪些假定要重新审查). The reconstruction does not rely on their parameters or results.
+The [verification record](复核记录.txt) covers **30 project modules including the entry point and 304 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The 16 three-sector scenarios, the two-service experiment and the original 700-row scalar benchmark are [archived for review](生产、实现与转形.md#哪些假定要重新审查). The reconstruction does not rely on their parameters or results.
 
 | Question | Where to look | Scope |
 |---|---|---|

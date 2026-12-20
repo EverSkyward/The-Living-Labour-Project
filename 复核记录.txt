@@ -2,7 +2,7 @@ Lean: 4.24.0
 mathlib: f897ebcf72cd16f89ab4577d0c826cd14afaafc7
 依赖：9 个 Git 版本与 lake-manifest.json 一致，跟踪文件无改动。
 Lake 构建通过。
-Praxis 项目模块 27（含入口）；持久常量 1388；索引定理和引理 273。
+Praxis 项目模块 30（含入口）；持久常量 1451；索引定理和引理 304。
 全部持久常量的传递公理依赖并集：Classical.choice, Quot.sound, propext
 范围：审计 Praxis 入口导入的全部项目模块及其持久常量，包括私有声明和生成辅助项；传递检查证明与定义的公理依赖。临时 example 随构建检查，但其未持久化的证明不参与常量审计或索引。源码禁用词扫描及构建警告检查是补充防线；词法扫描也检查注释和字符串，不能代替语义审计。本流程未独立重验外部库或 Lean 内核。
 replay.py 复算及数据比对通过。
@@ -243,10 +243,37 @@ Praxis.Social.after_sales · 公理：Classical.choice, Quot.sound, propext
 Praxis.Social.plan_total · 公理：Classical.choice, Quot.sound, propext
 Praxis.Social.stationary · 公理：Classical.choice, Quot.sound, propext
 Praxis.Social.ceiling_block · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.rate_order · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.same_pay · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.payroll_test · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.premium_barrier · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.offset_example · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.balance · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.change · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.one_piece · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.moving_offers · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.gained_offer · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.wage_benchmark · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.pivotal_range · 公理：无
+Praxis.SocialTime.replaced_lot · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.reserve_and_sell · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.separate_orders · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.later_arrival · 公理：Classical.choice, Quot.sound, propext
+Praxis.SocialTime.released_range · 公理：Classical.choice, Quot.sound, propext
 Praxis.Tail.exact_iff · 公理：Classical.choice, Quot.sound, propext
 Praxis.Tail.enough_of_unbounded_tail_sums · 公理：Classical.choice, Quot.sound, propext
 Praxis.Tail.tendsto_of_unbounded_tail_sums · 公理：Classical.choice, Quot.sound, propext
 Praxis.Tail.first_period_counterexample · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.common_test · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.change_at_common_rate · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.masked · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.rate_information · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.price_information · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.aggregate_change · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.profit_room · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.binding_offers · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.time_balance · 公理：Classical.choice, Quot.sound, propext
+Praxis.Transformation.time_ceiling · 公理：Classical.choice, Quot.sound, propext
 Praxis.Turn.exactTurns_iff · 公理：Classical.choice, Quot.sound, propext
 Praxis.Turn.canTurn_of_shorter_circulation · 公理：Classical.choice, Quot.sound, propext
 Praxis.Turn.exactTurns_le_of_shorter_circulation · 公理：Classical.choice, Quot.sound, propext
@@ -282,3 +309,7 @@ Praxis.Workshop.rollover · 公理：Classical.choice, Quot.sound, propext
 Praxis.Workshop.renews_iff · 公理：Classical.choice, Quot.sound, propext
 Praxis.Workshop.transparent_selection · 公理：Classical.choice, Quot.sound, propext
 Praxis.Workshop.misclassified · 公理：Classical.choice, Quot.sound, propext
+Praxis.Workweek.pool_gap · 公理：Classical.choice, Quot.sound, propext
+Praxis.Workweek.pool_exact · 公理：Classical.choice, Quot.sound, propext
+Praxis.Workweek.shift_fits · 公理：Classical.choice, Quot.sound, propext
+Praxis.Workweek.hiring_limit · 公理：Classical.choice, Quot.sound, propext

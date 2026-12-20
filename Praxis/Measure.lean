@@ -10,7 +10,7 @@ open Finset
 
 structure Formation where
   retained : ℝ
-  necessary : ℝ
+  necessary : ℝ  -- Specify the division first; First fixes a cost sum, not a wage.
   living : ℝ
 
 structure Return where
