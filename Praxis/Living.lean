@@ -33,7 +33,7 @@ structure Shift where
   necessary : 0 < need
 
 def fresh (d : Shift) := d.time * d.effective
-def surplus (d : Shift) := fresh d - d.need
+def surplus (d : Shift) := fresh d - d.need  -- Signed balance, not a positive work event.
 def excess {P : Type*} (h : Hiring P) (d : Shift) (money : ℝ) :=
   money * fresh d - h.wage
 

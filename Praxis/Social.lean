@@ -18,11 +18,11 @@ structure Period (I : Type*) where
 
 variable (d : Period I)
 def W (i : I) := d.c i + d.l i
-def M (i : I) := d.l i - d.n i
+def M (i : I) := d.l i - d.n i  -- Signed normal balance. See Division.normal_bridge.
 def profit (i : I) := d.X i - d.k i
 def gap (i : I) := d.k i - (d.c i + d.n i)
 
--- The two equalities are simultaneous premises of the transformation problem.
+-- Simultaneous premises at the normal benchmark. Division.Net tracks wage charges separately.
 structure Admitted : Prop where
   price : ∑ i, d.X i = ∑ i, W d i
   profit : ∑ i, Social.profit d i = ∑ i, M d i

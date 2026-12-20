@@ -2,8 +2,8 @@ import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Set.Basic
 
-/- One specified operation, place and deadline. Each way is an independently
-   established possibility, not a rule predicting output. The two roles may
+/- One specified operation, place and deadline. A Way is a two-column
+   role profile. Methods retains distinct processes across pacts. The roles may
    overlap. Withholding approval and declining to work are different acts. -/
 namespace Praxis.Cooperation
 

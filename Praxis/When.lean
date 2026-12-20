@@ -17,8 +17,8 @@ def increment (need : ℝ) (work : ℕ → ℝ) (n : ℕ) :=
 theorem next (work : ℕ → ℝ) (n : ℕ) : done work (n+1) = done work n+work n :=
   sum_range_succ work n
 
--- Within one production spell, with a fixed value of labour power. We may
--- order the equivalent necessary and surplus portions for the calculation.
+-- Within one production spell at a fixed threshold. Ordering equivalent
+-- portions is a convention. See Division.from_events for the scope of sums.
 theorem at_work {work : ℕ → ℝ} {n : ℕ} (need : ℝ) (hw : 0 ≤ work n) :
     increment need work n = min (work n) (max (done work (n+1)-need) 0) := by
   unfold increment beyond

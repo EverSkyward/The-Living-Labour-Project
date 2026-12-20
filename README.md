@@ -24,6 +24,8 @@
 
 **Chapter 2 · [When does an hour count as an hour of social labour?](一小时怎样成为社会的一小时.md)** · A workshop saves an hour on one piece. Can the buyer pay an hour less for every piece? Follow the fixture from the shop floor to normal conditions of production, rival offers and [a shipment that can now be replaced](一小时怎样成为社会的一小时.md#夹具怎样使一批货变得可替代). [Lean proofs](Praxis/SocialTime.lean)
 
+**Chapter 3 · [Can downtime at one factory cancel surplus labour at another?](停机能抵掉别人的剩余劳动吗.md)** · Both firms pay wages in full, sell everything and earn the same rate of profit. Workers perform four hours of surplus labour. Why is the net balance only two? [What if individual work records are missing?](停机能抵掉别人的剩余劳动吗.md#少了个人工票还能知道多少) · [Lean proofs](Praxis/Division.lean) · [Review and response](评议与复核.md#两份日约对旧稿的检验)
+
 **[Living labour and inversion](活劳动与颠倒.md)** · A team of spinners finds a quicker way to join broken threads. The next morning, management uses it to set a higher quota. Whose productive power has grown? Who decides what to do with the time saved? Five studies follow this question from a page reference in Marx’s notebooks to a workers’ inquiry and the next shift.
 
 **We study living labour through our own collective labour.** Workers, readers of Marx, historians, philosophers and mathematicians can all question one another’s claims. We bring close readings of original texts together with workplace inquiry and use modern mathematics and the Lean 4 proof assistant to check specific deductions. Our goal is a rigorous theory that working people can understand, test and help develop.
@@ -126,13 +128,15 @@ A schedule shows gaps between shifts. Workers can tell us whether they are free 
 
 ## What has been checked?
 
-The [verification record](复核记录.txt) covers **30 project modules including the entry point and 304 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The 16 three-sector scenarios, the two-service experiment and the original 700-row scalar benchmark are [archived for review](生产、实现与转形.md#哪些假定要重新审查). The reconstruction does not rely on their parameters or results.
+The [verification record](复核记录.txt) covers **33 project modules including the entry point and 329 indexed public theorems and lemmas**. The [index](证明索引.md) separates identities, numerical examples, counterexamples, criteria, recurrences and analysis. The 16 three-sector scenarios, the two-service experiment and the original 700-row scalar benchmark are [archived for review](生产、实现与转形.md#哪些假定要重新审查). The reconstruction does not rely on their parameters or results.
 
 | Question | Where to look | Scope |
 |---|---|---|
 | Does hiring determine how much new value is created? | [Living](Praxis/Living.lean#L7-L60) | The model permits different uses of labour-power under the same contract. |
-| When does surplus labour occur? | [When](Praxis/When.lean#L4-L43) | The calculation separates work from later transactions. The ordering of equivalent portions of the working day is a convention. |
-| Which aggregate equalities are imposed? | [Social](Praxis/Social.lean#L25-L43) | Total price = total value and total profit = total surplus value are simultaneous **premises** for each admissible period of the transformation model. Their feasibility and preservation require separate arguments. |
+| What if a clause covers only one of two fixtures with identical crews? | [Methods](Praxis/Methods.lean) | [Keep the methods distinct](活劳动与社会关系.md#同一张人员表两副夹具) through successive agreements before testing who can prevent a start. |
+| When does surplus labour occur? | [When](Praxis/When.lean#L4-L45) · [Division](Praxis/Division.lean#L79-L105) | During production. Ordering equivalent portions at a fixed threshold is a convention. Gross excess equals the net balance plus shortfalls. |
+| Which aggregate equalities are imposed? | [Social](Praxis/Social.lean#L25-L43) · [Two benchmarks](停机能抵掉别人的剩余劳动吗.md#五两总量的第二个等号接哪一笔) | Total price = total value and total profit = total surplus value are simultaneous **premises** for each period. Distinguish the net balance after normal requirements from that after accrued wages. |
+| Can the same prices carry over to the next period? | [Carry](Praxis/Carry.lean) | The answer can change depending on [which lots are actually used up](利润尺度的反例与边界.md#再过一期哪一栏又起作用). |
 | Can production repeat? | [Reproduction](Praxis/Reproduction.lean) · [transactions](订单与支付.jsonl) | For a specified family, the same age structure returns and a sharp initial cash threshold permits the payment sequence to repeat. |
 | Do profit rates converge? | [Receipts](Praxis/Receipts.lean) · [Orders](Praxis/Orders.lean) | Funded service orders give a conditional convergence theorem and a reversal under different spending. The [legacy example](Praxis/Circuits.lean) treats capacities as given. |
 
